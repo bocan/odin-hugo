@@ -34,7 +34,7 @@ RUN go build -v -ldflags "-X github.com/gohugoio/hugo/common/hugo.vendorInfo=doc
 # ---
 
 # https://hub.docker.com/_/alpine
-FROM alpine:3.24
+FROM alpine:3.25
 
 # renew global args from above
 ARG HUGO_VERSION
